@@ -20,12 +20,11 @@ Then, create a new HTML file `index.html`.
 <head>
   <meta charset="utf-8">
   <title>Koturno Sample Project</title>
+  <script src="src/main.js" charset="utf-8" type="module"></script>
 </head>
 
 <body>
   <div id="koturno-ui"></div>
-
-  <script src="src/main.js" charset="utf-8" type="module"></script>
 </body>
 
 </html>
